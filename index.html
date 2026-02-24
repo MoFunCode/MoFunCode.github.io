@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Backend Engineer building intentional tech for meaningful connections. Check out NiyyahMatch - a Muslim matchmaking app that challenges the paradox of choice.">
+    <title>Mo - Backend Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">Mo</a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#project" class="nav-link">Project</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <h1 class="hero-title">مرحبا (Hello), I'm <span class="highlight">Mo</span></h1>
+            <p class="hero-subtitle">Backend Engineer</p>
+            <p class="hero-description">Building intentional tech for meaningful connections.</p>
+            <div class="hero-links">
+                <a href="https://github.com/MoFunCode" target="_blank" rel="noopener" class="btn btn-secondary">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    GitHub
+                </a>
+                <a href="mailto:mohamed.sul02@gmail.com" class="btn btn-primary">Get in Touch</a>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Section -->
+    <section id="project" class="project">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Project</h2>
+            </div>
+
+            <!-- Project Hero -->
+            <div class="project-hero">
+                <h3 class="project-title">NiyyahMatch</h3>
+                <p class="project-tagline">What if you could only match with one person at a time?</p>
+            </div>
+
+            <!-- The Story -->
+            <div class="content-block">
+                <h4>The Problem</h4>
+                <p>Modern dating apps give you endless options - swipe left, swipe right, keep scrolling. For Muslim singles looking for marriage, this creates a paradox: more choices = less commitment = fewer meaningful connections.</p>
+                <p>People treat potential partners like a buffet. Always wondering if someone "better" is just one more swipe away.</p>
+            </div>
+
+            <div class="content-block">
+                <h4>The Solution: Match Lock</h4>
+                <p>NiyyahMatch flips the script with a simple rule: <strong>you can only have ONE active match at a time.</strong></p>
+                <p>Here's how it works:</p>
+                <ul>
+                    <li>You get 12 daily swipes (resets at midnight UTC)</li>
+                    <li>When you match with someone, your profile is "locked"</li>
+                    <li>You can't browse new profiles while matched</li>
+                    <li>You message, get to know each other, and decide: move forward or move on</li>
+                    <li>Only after resolving the current match can you explore new connections</li>
+                </ul>
+                <p>It forces intentionality. No hedging bets, no endless window shopping. Just focused, meaningful conversations.</p>
+            </div>
+
+            <!-- UI Mockups -->
+            <div class="content-block">
+                <h4>App Flow</h4>
+                <div class="mockup-grid">
+                    <img src="assets/mockups/welcome-flow.png" alt="NiyyahMatch welcome and account creation flow showing onboarding steps" style="max-width: 100%; border-radius: 8px; margin-bottom: 1.5rem;">
+                    <img src="assets/mockups/match-lock-feature.png" alt="NiyyahMatch match lock feature - showing daily discovery, match screen, and locked browsing state" style="max-width: 100%; border-radius: 8px;">
+                </div>
+                <p style="text-align: center; color: var(--text-muted); font-size: 0.9rem; margin-top: 1rem;">The match lock in action: once you match, browsing is locked until you resolve the current connection</p>
+            </div>
+
+            <!-- Why I Built This -->
+            <div class="content-block">
+                <h4>Why I Built This (Honestly)</h4>
+                <p>I didn't start NiyyahMatch thinking "I'm going to build the next big dating app." I started it because I wanted to learn Spring Boot beyond the basic CRUD tutorials, and I figured if I'm going to spend weeks on a project, it might as well solve a real problem.</p>
+                <p>Turns out, building something people might actually use forces you to learn fast:</p>
+                <ul>
+                    <li><strong>Security was a wake-up call.</strong> Can't just store passwords in plain text when you're dealing with real user data. Learned about BCrypt, JWT tokens, NIST compliance standards - stuff that actually matters in production.</li>
+                    <li><strong>Database design got real.</strong> Relationships between users, matches, messages, swipes - I had to think through edge cases I'd never encountered in tutorials. What happens when both users swipe right at the same time? How do you prevent duplicate matches?</li>
+                    <li><strong>API architecture clicked.</strong> Building a proper layered structure (Controller → Service → Repository) felt overly complex at first, but once you have 20+ endpoints, it makes total sense. Separation of concerns isn't just theory.</li>
+                    <li><strong>Validation is harder than it looks.</strong> Custom validators, DTO patterns, exception handling - you don't appreciate this stuff until you try to build an API that doesn't crash when users send garbage data.</li>
+                </ul>
+                <p>The "match lock" idea came from watching friends swipe through hundreds of profiles and never actually message anyone. Made it part of the project spec, and suddenly I had a unique feature to build around. Happy accident.</p>
+            </div>
+
+            <!-- Tech Deep Dive -->
+            <div class="content-block">
+                <h4>Tech Stack & Architecture</h4>
+                <p>Built a production-ready Spring Boot backend with security and scalability in mind:</p>
+
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <h5>Backend</h5>
+                        <ul>
+                            <li>Java 17 + Spring Boot 4.0.1</li>
+                            <li>PostgreSQL 15 with JPA/Hibernate</li>
+                            <li>Maven for dependency management</li>
+                        </ul>
+                    </div>
+                    <div class="tech-item">
+                        <h5>Security</h5>
+                        <ul>
+                            <li>JWT token-based authentication</li>
+                            <li>BCrypt password hashing (NIST SP 800-63B compliant)</li>
+                            <li>DTO pattern to prevent password exposure</li>
+                        </ul>
+                    </div>
+                    <div class="tech-item">
+                        <h5>API Design</h5>
+                        <ul>
+                            <li>RESTful endpoints with Swagger docs</li>
+                            <li>Global exception handling</li>
+                            <li>Custom validators (e.g., @MinAge)</li>
+                        </ul>
+                    </div>
+                    <div class="tech-item">
+                        <h5>Architecture</h5>
+                        <ul>
+                            <li>Clean layered structure</li>
+                            <li>Controller → Service → Repository → Entity</li>
+                            <li>Bean validation (JSR 380)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Code Samples -->
+            <div class="content-block">
+                <h4>Code Highlights</h4>
+
+                <div class="code-sample">
+                    <div class="code-label">Custom Validator for Age Verification</div>
+                    <pre><code>@Target({ElementType.FIELD, ElementType.PARAMETER})
+@Retention(RetentionPolicy.RUNTIME)
+@Constraint(validatedBy = MinAgeValidator.class)
+public @interface MinAge {
+    String message() default "Must be at least 18 years old";
+    int value() default 18;
+    // ... constraint boilerplate
+}
+
+// Validator implementation ensures users meet minimum age requirement
+public class MinAgeValidator implements ConstraintValidator&lt;MinAge, LocalDate&gt; {
+    private int minAge;
+
+    @Override
+    public boolean isValid(LocalDate birthDate, ConstraintValidatorContext context) {
+        if (birthDate == null) return false;
+        return Period.between(birthDate, LocalDate.now()).getYears() &gt;= minAge;
+    }
+}</code></pre>
+                    <p class="code-note">Why this matters: Age verification is critical for a marriage app. Custom validators keep validation logic clean and reusable across the codebase.</p>
+                </div>
+
+                <div class="code-sample">
+                    <div class="code-label">DTO Pattern for Security</div>
+                    <pre><code>public class UserResponseDTO {
+    private Long id;
+    private String email;
+    private String firstName;
+    // ... other safe fields
+    // NOTE: Password is NEVER exposed in DTOs
+
+    public static UserResponseDTO fromEntity(User user) {
+        return UserResponseDTO.builder()
+            .id(user.getId())
+            .email(user.getEmail())
+            .firstName(user.getFirstName())
+            .build();
+    }
+}</code></pre>
+                    <p class="code-note">The DTO pattern ensures sensitive data (like hashed passwords) never leaves the database layer. Every API response uses DTOs instead of raw entities.</p>
+                </div>
+
+                <div class="code-sample">
+                    <div class="code-label">Match Lock Business Logic</div>
+                    <pre><code>public boolean canUserSwipe(Long userId) {
+    // Check if user has an active match
+    Optional&lt;Match&gt; activeMatch = matchRepository
+        .findActiveMatchForUser(userId);
+
+    if (activeMatch.isPresent()) {
+        // User is "locked" - cannot browse new profiles
+        return false;
+    }
+
+    // Check daily swipe limit
+    int swipesToday = swipeRepository
+        .countSwipesForUserToday(userId);
+
+    return swipesToday &lt; MAX_DAILY_SWIPES; // 12 swipes per day
+}</code></pre>
+                    <p class="code-note">This is the core of the "match lock" feature. Simple boolean check, but it fundamentally changes user behavior - no multitasking matches.</p>
+                </div>
+            </div>
+
+            <!-- API Documentation -->
+            <div class="content-block">
+                <h4>Interactive API Documentation</h4>
+                <img src="assets/screenshots/Swagger.png" alt="Swagger UI showing NiyyahMatch API endpoints - user-controller, match-controller, message-controller, and auth-controller" style="max-width: 100%; border-radius: 8px; border: 1px solid var(--border-color);">
+                <p style="text-align: center; color: var(--text-muted); font-size: 0.9rem; margin-top: 1rem;">Full OpenAPI documentation with interactive testing - all endpoints organized by controller</p>
+            </div>
+
+            <!-- What's Next -->
+            <div class="content-block">
+                <h4>Current Status & Roadmap</h4>
+                <p><strong>Backend MVP:</strong> Complete</p>
+                <p><strong>Up Next:</strong></p>
+                <ul>
+                    <li>Integration testing suite</li>
+                    <li>React frontend development</li>
+                    <li>Private beta launch with Muslim student communities</li>
+                </ul>
+            </div>
+
+            <!-- Links -->
+            <div class="project-links">
+                <a href="https://github.com/MoFunCode/niyyah-match" target="_blank" rel="noopener" class="btn btn-secondary">
+                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    View on GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-layout">
+                    <img src="assets/profile-photo.jpg" alt="Mo - Backend Engineer" class="profile-photo">
+                    <div class="about-text">
+                        <p>I'm a backend engineer who gets excited about solving real problems with clean code. NiyyahMatch started because I saw people in my community struggling with the same dating app fatigue everyone else faces, but with the added pressure of finding someone who shares their faith and values.</p>
+                        <p>When I'm not coding, you'll find me at the mosque, reading, working on calisthenics, running, playing soccer, or drinking chai with friends.</p>
+                        <p>Looking for backend or fullstack opportunities where I can work with people who care about building things that matter.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Let's Connect</h2>
+            <p class="contact-intro">Always happy to talk about projects, opportunities, or just grab chai and chat.</p>
+            <div class="contact-links">
+                <a href="https://github.com/MoFunCode" target="_blank" rel="noopener" class="contact-link">
+                    <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    <span>GitHub</span>
+                </a>
+                <a href="https://www.linkedin.com/in/mohamed-jami/" target="_blank" rel="noopener" class="contact-link">
+                    <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="mailto:mohamed.sul02@gmail.com" class="contact-link">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    <span>Email</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Thanks for stopping by.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
